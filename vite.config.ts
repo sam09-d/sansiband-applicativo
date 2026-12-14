@@ -2,7 +2,8 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
 export default defineConfig({
-  base: '/sansiband/',
+  // GitHub Pages serve questo progetto dalla sottocartella del repository.
+  base: '/sansiband-applicativo/',
   plugins: [react()],
   server: {
     host: '127.0.0.1',
